@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Things That Were Still There"
-date: 2026-11-29
+date: 2026-11-28
 categories: [unconscious]
 tags: [dreams, reflection]
 ---
