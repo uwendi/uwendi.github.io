@@ -39,7 +39,7 @@ While looking for a picture to go with this post, I found another one from 2005.
 
 <figure style="max-width: 420px; margin: 1.5em auto;">
   <img src="{{ '/assets/images/uwendi-clei-2005.png' | relative_url }}" alt="Wendi holding a microphone and looking up during her conference presentation." style="display: block; width: 100%; height: auto;">
-  <figcaption style="text-align: center;">Me at the CLEI 2025, Cali, Colombia</figcaption>
+  <figcaption style="text-align: center;">Me at the CLEI 2005, Cali, Colombia</figcaption>
 </figure>
 
 I was presenting a paper about program refinement. The young woman in that photo had no idea it would be twenty years before she gave another conference talk.
