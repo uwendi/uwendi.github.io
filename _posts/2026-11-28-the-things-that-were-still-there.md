@@ -33,7 +33,7 @@ My collaboration with Jordan and Pete may have offered a feeling of continuity w
 
 The talk is *very* interesting as well. The three of us were discussing something that could be presented to others. Perhaps that was simply the kind of situation my mind associated with technical collaboration. It could also have reflected a sense of being involved in something worth sharing.
 
-Which brings something wonderfully uncanny. In the dream, the three of us were discussing who should give a talk. I gave a reason for not choosing myself, and I thought it would probably be Jordan. I also had the impression that the talk would be *a few months later*. And less than four months later, *I* gave a talk at a conference in Japan, about bringing functional safety to a compiler infrastructure!
+Which brings me to something wonderfully uncanny. In the dream, the three of us were deciding who should give a talk. I’d given my reason for ruling myself out, and I thought it would probably be Jordan. As for when, I had the impression it would be *a few months later*. When I had that dream, I had no plans to give a conference talk. The idea hadn’t even crossed my mind. And yet, less than four months later, *I* was the one giving a talk at AsiaLLVM in Tokyo, about bringing functional safety to the LLVM compiler infrastructure!
 
 While looking for a picture to go with this post, I found another one from 2005.
 
