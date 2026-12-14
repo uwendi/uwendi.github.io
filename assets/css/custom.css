@@ -14,10 +14,13 @@
 
 .site-nav {
   margin: 1.5em 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1em;
 }
 
 .site-nav a {
-  margin-right: 1em;
+  white-space: nowrap;
   text-decoration: none;
   font-weight: 500;
 }

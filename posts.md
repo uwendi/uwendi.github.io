@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Posts
+title: All Posts
 permalink: /posts/
 ---
 
-# Posts
+# All Posts
 
 {% if site.posts.size == 0 %}
 _This is where blog posts will live. No posts yet — coming gradually._
