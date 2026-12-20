@@ -12,9 +12,7 @@ excerpt: "The 62 references from my 2007 thesis, with links and an index by chap
 
 I’ve kept one bibliography for the whole [reconstructed and guided edition](https://uwendi.github.io/research/masters-thesis/2026/02/13/revisiting-masters-thesis.html). Each work has the same number it had on pages 109–113 of the [original thesis](https://www.researchgate.net/publication/393004451_Verificacion_Formal_Asistida_por_Computador_de_Algoritmos_de_Busqueda_en_Profundidad_y_en_Amplitud). Beneath each entry you’ll find the chapters and page numbers where I cited it. The chapter links take you back to the passage in the translation.
 
-> **Note**
->
-> The access dates are the ones I recorded for the thesis. I’ve filled in some publication details and added links to papers, books, project pages and catalog records. Where I could only offer a search or a related resource, I’ve labeled it separately.
+The access dates are the ones I recorded for the thesis. I’ve filled in some publication details and added links to papers, books, project pages and catalog records. Where I could only offer a search or a related resource, I’ve labeled it separately.
 
 > **Warning**
 >
@@ -24,6 +22,7 @@ I’ve kept one bibliography for the whole [reconstructed and guided edition](ht
 .thesis-ref { margin: 0 0 1.2em; scroll-margin-top: 1.5em; overflow-wrap: anywhere; }
 .thesis-ref:target { border-left: .2em solid currentColor; padding-left: .75em; background: rgba(100, 150, 145, .12); }
 .thesis-ref small { display: block; margin-top: .2em; }
+.thesis-index:not([open]) { margin-bottom: 20px; }
 .thesis-index summary { cursor: pointer; }
 .thesis-index a { display: inline-block; }
 </style>
