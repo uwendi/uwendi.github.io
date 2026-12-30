@@ -29,6 +29,7 @@ to think carefully, learn openly, and to give shape to thoughts and intuitions t
 - [Projects]({{ '/projects/' | relative_url }}) — Things I’m building or experimenting with.
 - [Reflections]({{ '/reflections/' | relative_url }}) — On work, learning, and what we pass on to one another.
 - [Unconscious]({{ '/unconscious/' | relative_url }}) — Dreams I remember and the questions they leave me with.
+- [Atelier]({{ '/atelier/' | relative_url }}) — Things I make by hand, on paper and in fabric.
 
 <!-- 
 ## Math test :)
