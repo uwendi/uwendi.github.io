@@ -23,7 +23,6 @@ to think carefully, learn openly, and to give shape to thoughts and intuitions t
 
 ## Explore
 
-- [About]({{ '/about/' | relative_url }}) — A little about me and how to reach me.
 - [All Posts]({{ '/posts/' | relative_url }}) — Everything I’ve written here, newest first.
 - [Research & Archives]({{ '/research/' | relative_url }}) — Earlier work I’m revisiting, translating, and sharing.
 - [Projects]({{ '/projects/' | relative_url }}) — Things I’m building or experimenting with.
