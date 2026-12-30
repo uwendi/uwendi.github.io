@@ -10,6 +10,10 @@ covers:
 
 Every now and then, I put my keyboard aside and pick up a pencil, a paintbrush, or a needle and thread.
 
+Or a camera.
+
+Most of my photographs end up on [Instagram](https://www.instagram.com/we.urribarri/).
+
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2rem;">
 {%- for work in site.categories["art"] -%}
   {%- assign cover = page.covers[work.slug] -%}
